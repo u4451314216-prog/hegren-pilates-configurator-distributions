@@ -13,6 +13,10 @@ ready in front of you — nothing to install, no setup wizard, and no admin
 rights required. Any modern browser is all you need to run one. The packages
 are made for **authorized Hegren distributors**.
 
+The idea is simple: you download the package and put its folder on
+**your own website's hosting** — from then on, your website offers the
+configurator to your visitors, running entirely from your side.
+
 Note: this repository stores no program code — the only file in it is this
 README. Every usable package hangs on a release, as shown below.
 
@@ -83,13 +87,18 @@ confirming that a big download like this completed.
    styles come from Google's public fonts service when you are online, the
    configurator itself runs fine offline too (the letter shapes just look
    plainer).
-3. **Preview it.** Try opening **index.html** in your browser (double-click
-   it). If the page opens — great! If your browser shows a blank page or
-   refuses to show it, that is the *browser* being strict about files opened
-   straight from the disk — not a problem with the package. The reliable way
-   to view it is the one described in the **UPDATE.md** file inside the
-   folder: your IT person or your host provider points any simple website
-   hosting at this folder, and nothing else is needed.
+3. **Put it on your website — the real purpose.** The folder you unzipped
+   IS the whole website: get it onto your own hosting (your server, your
+   control panel's file manager, your provider's hosting page — the
+   step-by-step recipe = the **UPDATE.md** file inside the folder; an IT
+   person can follow it in minutes). From then on your site serves the
+   configurator: your visitors choose the Talma 62's options, and the page
+   produces a printable spec sheet with a product code they can keep —
+   no special software needed.
+   *Just want a quick look first?* Try opening **index.html** by
+   double-clicking it. If your browser shows a blank page or refuses,
+   that is the *browser* being strict about files opened straight from
+   the disk — once it is hosted per the recipe above, it loads normally.
 4. **Choose the language** by adding a small tag to the end of the web
    address of the page: `?lang=el` for Greek or `?lang=en` for English
    (those are the only two today).
@@ -161,6 +170,9 @@ acknowledgements of other software are in **THIRD-PARTY-NOTICES.txt**.
 Framing, mirroring or white-labeling the configurator is not permitted, and
 the simplest path to an answer for anything unclear is one e-mail to
 **info@hegren.gr**.
+
+(Prefer Hegren to run the hosting for you instead of self-hosting? Ask at
+**info@hegren.gr** about the hosted option.)
 
 ## Quick reference card
 
